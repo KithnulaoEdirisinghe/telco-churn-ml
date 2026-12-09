@@ -1,5 +1,5 @@
-gender,Customers,Actual churn rate,Predicted churn rate,Recall,Precision,SeniorCitizen
-Female,687,0.281,0.392,0.767,0.55,
-Male,722,0.251,0.399,0.812,0.51,
-,1187,0.233,0.349,0.754,0.502,No
-,222,0.441,0.644,0.888,0.608,Yes
+gender,Customers,Actual churn rate,Predicted churn rate,Recall,False positive rate,Precision,SeniorCitizen
+Female,687,0.281,0.392,0.767,0.245,0.55,
+Male,722,0.251,0.399,0.812,0.261,0.51,
+,1187,0.233,0.349,0.754,0.226,0.502,No
+,222,0.441,0.644,0.888,0.452,0.608,Yes
